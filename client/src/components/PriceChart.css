@@ -1,0 +1,89 @@
+.chart-container {
+  background: #ffffff;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  padding: 16px;
+  transition: all 0.2s ease;
+}
+
+.chart-container:active {
+  background-color: #fafafa;
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #efefef;
+}
+
+.chart-header h3 {
+  color: #262626;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.chart-stats {
+  color: #8e8e8e;
+  font-size: 0.8125rem;
+  font-weight: 400;
+}
+
+.chart-placeholder {
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #8e8e8e;
+  font-size: 0.875rem;
+  background-color: #fafafa;
+  border-radius: 4px;
+}
+
+.custom-tooltip {
+  background: #262626;
+  border-radius: 8px;
+  padding: 8px 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.tooltip-label {
+  font-weight: 400;
+  margin-bottom: 4px;
+  color: #ffffff;
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
+
+.tooltip-value {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 4px 0;
+  color: #ffffff;
+}
+
+.tooltip-range {
+  font-size: 0.6875rem;
+  color: #ffffff;
+  margin-top: 4px;
+  opacity: 0.7;
+}
+
+@media (max-width: 768px) {
+  .chart-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .chart-container {
+    padding: 12px;
+  }
+
+  .chart-placeholder {
+    height: 200px;
+  }
+}
+
